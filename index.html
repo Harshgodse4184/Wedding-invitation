@@ -49,6 +49,22 @@
     --ink-soft: #7a5a58;
   }
 
+  @font-face {
+    font-family: "Tiro Devanagari Marathi";
+    src: url("assets/fonts/TiroDevanagariMarathi-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Tiro Devanagari Marathi";
+    src: url("assets/fonts/TiroDevanagariMarathi-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+  }
+
   * { box-sizing: border-box; }
 
   html, body {
@@ -390,6 +406,20 @@
     line-height: 1.25;
     color: var(--wine-deep);
     margin: 0;
+  }
+  #topTyped,
+  #bottomTyped {
+    font-family: "Cormorant Garamond", "Tiro Devanagari Marathi", serif;
+    font-size: 1.08em;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  html[lang="mr"] #topTyped,
+  html[lang="mr"] #bottomTyped {
+    font-family: "Tiro Devanagari Marathi", "Noto Sans Devanagari", serif;
+    font-style: italic;
+    letter-spacing: 0;
   }
   .ch { display: inline-block; opacity: 0; filter: blur(6px); transform: translateY(8px); transition: opacity 0.5s ease, filter 0.5s ease, transform 0.5s ease; }
   .ch.is-in { opacity: 1; filter: blur(0); transform: translateY(0); }
@@ -1165,8 +1195,8 @@
       pauseMusic: "पार्श्वसंगीत थांबवा",
       celebrationBegun: "सोहळा सुरू झाला आहे!",
       unitDays: "दिवस", unitHrs: "तास", unitMin: "मि.", unitSec: "से.",
-      inviteLinePrefix: "मनात आनंद घेऊन, आमची कुटुंबे ",
-      inviteLineText: "या विवाह सोहळ्यास आपली उपस्थिती असावी ही नम्र विनंती",
+      inviteLinePrefix: "मनात आनंद घेऊन, आपण सर्वांनी ",
+      inviteLineText: "या विवाह सोहळ्यास उपस्थित राहावे, ही नम्र विनंती",
       familiesClosing: "सप्रेम, रोहन व काजल यांचे कुटुंबीय",
       ourSong: "🎵 आमचे गाणे"
     },
@@ -1876,4 +1906,3 @@
 </script>
 </body>
 </html>
-
